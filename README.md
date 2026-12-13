@@ -1,3 +1,6 @@
-# Private skill backup
+# 통합스킬모음
 
-Contains private plugin source backups. PC skill backup is pending.
+개인 스킬을 보관하는 비공개 저장소입니다.
+
+- `web/`: 확인된 개인 플러그인 스킬과 설정 백업
+- PC 스킬: 아직 등록되지 않았습니다.
