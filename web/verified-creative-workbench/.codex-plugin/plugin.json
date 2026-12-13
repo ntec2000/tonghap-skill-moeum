@@ -1,0 +1,19 @@
+{
+  "interface": {
+    "capabilities": [],
+    "category": "Productivity",
+    "developerName": "Peter Choi",
+    "displayName": "\uac80\uc99d\ud615 AI \uc5c5\ubb34 \ud1b5\ud569 \ub3c4\uc6b0\ubbf8",
+    "shortDescription": "\ucf54\ub529\u00b7\ubb38\uc11c\u00b7\ub514\uc790\uc778\u00b7\ubcf4\uc548 \uac80\uc99d",
+    "longDescription": "\uae30\uc874 \uc2a4\ud0ac\uc744 \ubcf4\uc874\ud558\uba70 AG-UI \ud504\ub85c\ud1a0\ucf5c \uc124\uacc4 \ubc0f \uac80\uc99d \uac00\uc774\ub4dc\ub97c \ucd94\uac00\ud569\ub2c8\ub2e4.",
+    "defaultPrompt": null
+  },
+  "name": "verified-creative-workbench",
+  "version": "0.6.38",
+  "description": "Verification-first creative workflows with code-driven video production.",
+  "author": {
+    "name": "Peter Choi"
+  },
+  "keywords": [],
+  "skills": "./skills"
+}

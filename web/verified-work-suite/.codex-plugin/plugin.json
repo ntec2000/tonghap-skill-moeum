@@ -1,0 +1,24 @@
+{
+  "interface": {
+    "capabilities": [],
+    "category": "Productivity",
+    "defaultPrompt": [
+      "\ucf54\ub529 \uc18c\uc2a4\ub97c \uac80\ud1a0\ud558\uace0 \uac80\uc99d \ud6c4 \uc218\uc815\ud574 \uc8fc\uc138\uc694.",
+      "\uc6d0\ubb38 \ub204\ub77d \uc5c6\uc774 \ubc88\uc5ed\ud558\uace0 \uadfc\uac70\ub97c \ud655\uc778\ud574 \uc8fc\uc138\uc694.",
+      "\ub514\uc790\uc778\u00b7\uc601\uc0c1\u00b7\uc774\ubbf8\uc9c0\u00b7PPT \uc81c\uc791 \uacc4\ud68d\uc744 \uc138\uc6cc \uc8fc\uc138\uc694."
+    ],
+    "developerName": "Peter Choi",
+    "displayName": "\uac80\uc99d \uc6b0\uc120 AI \uc5c5\ubb34 \ud1b5\ud569",
+    "longDescription": "\ucf54\ub529, \ubc88\uc5ed, \ub514\uc790\uc778, \uc601\uc0c1, \uc774\ubbf8\uc9c0 \uc0dd\uc131, PPT \uc791\uc131\uc758 \uc791\uc5c5 \ud750\ub984\uc744 \ud1b5\ud569\ud569\ub2c8\ub2e4. \uc124\uce58\ub41c \ub3c4\uad6c\ub97c \uc6b0\uc120 \ud65c\uc6a9\ud558\uba70 \uac80\uc99d\ub418\uc9c0 \uc54a\uc740 \ub0b4\uc6a9\uc740 \uc0dd\uc131\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4.",
+    "shortDescription": "6\uac1c \uc5c5\ubb34\ub97c \uac80\uc99d \uc6b0\uc120\uc73c\ub85c \uc9c0\uc6d0"
+  },
+  "name": "verified-work-suite",
+  "version": "0.1.0",
+  "description": "Private six-workflow assistant for coding, translation, design, video, images and presentations with evidence-first safeguards.",
+  "author": {
+    "name": "Peter Choi",
+    "email": "ntec21c@gmail.com"
+  },
+  "keywords": [],
+  "skills": "./skills"
+}

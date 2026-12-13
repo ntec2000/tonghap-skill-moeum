@@ -1,0 +1,21 @@
+{
+  "name": "verified-creative-workbench",
+  "version": "0.6.38",
+  "description": "Verification-first creative workflows with code-driven video production.",
+  "author": {
+    "name": "Peter Choi"
+  },
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [],
+        "category": "Productivity",
+        "developerName": "Peter Choi",
+        "displayName": "검증형 AI 업무 통합 도우미",
+        "shortDescription": "코딩·문서·디자인·보안 검증",
+        "longDescription": "기존 스킬을 보존하며 AG-UI 프로토콜 설계 및 검증 가이드를 추가합니다."
+      }
+    }
+  }
+}
