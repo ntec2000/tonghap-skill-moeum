@@ -29,3 +29,28 @@ copy /b codex.zip.part001+codex.zip.part002+codex.zip.part003+codex.zip.part004 
 ```
 
 Expected SHA-256: `4b6e566547f494ed4b8a5950a11840544a04db76c6b82bbd10e666abf6e4370b`. Review files and licenses before restoring them. Some caches, virtual environments, and items detected as possible credentials were excluded from the supporting-files archive. Supporting files for other PC skills have not yet been uploaded.
+
+## 스킬 종류 / Skill categories
+
+아래는 보관된 스킬의 대표 분야와 예시입니다. 하나의 스킬이 여러 분야에 속할 수 있으며, 예시는 전체 목록이 아닙니다.
+
+The table summarizes representative categories and examples from the collection. Categories can overlap; the examples are not an exhaustive list.
+
+| 분야 / Category | 하는 일 / What it does | 스킬 예시 / Examples |
+| --- | --- | --- |
+| 디자인·UI/UX / Design & UI/UX | 화면 디자인, 반응형 구성과 접근성 검토 / Design interfaces and review responsiveness and accessibility | `frontend-design`, `ui-ux-pro-max` |
+| 웹·앱·데스크톱 / Web, mobile & desktop | 웹사이트와 애플리케이션의 개발·수정·검증 / Build, modify and verify websites and applications | `application-delivery-workflow`, `coding` |
+| Python·Cython / Python & performance | Python 개발과 실제 병목의 성능 측정·개선 / Develop Python and optimize measured bottlenecks | `modern-python`, `cython-performance-optimizer` |
+| 게임 / Game development | 2D·3D 게임의 구조와 제작 작업 / Plan and develop 2D and 3D games | `2d-games`, `3d-games` |
+| 번역·한국어 / Translation & Korean | 번역, 용어 일관성, 한국어 문장 다듬기 / Translate, maintain terminology and edit Korean prose | `translation`, `humanize-korean-editor` |
+| 발표자료 / Presentations | 발표 흐름과 슬라이드 제작·검수 / Plan, create and review presentations | `presentation`, `github-ppt-toolkit` |
+| 이미지·영상 / Images & video | 이미지 및 영상 제작 워크플로 / Support image and video production workflows | `image`, `video` |
+| 보안 / Security | 보안 위험 검토와 발견 사항 검증 / Review security risks and validate findings | `security-audit-review`, `api-security-testing` |
+| 검색·검증 / Search & verification | 스킬과 자료 검색, 출처 확인 / Find skills and verify information and sources | `find-skills-verified`, `hallucination-verification` |
+| 토큰·성능 최적화 / Token & performance optimization | 필요한 맥락을 선별하고 비용·성능을 측정 / Select relevant context and measure costs and performance | `cloud-coding-optimizer`, `cython-performance-optimizer` |
+| 공개 AI 모델·자동화 / Open models & automation | 공개 모델 활용과 서비스 연결·업무 자동화 설계 / Select open models and design integrations and automation | `open-model-router`, `automation-connection-workflow` |
+| 스킬 통합 관리 / Skill coordination | 요청에 맞는 사용 가능한 스킬을 선택하고 함께 적용 / Select and coordinate available skills for a task | `unified-skill-orchestrator` |
+
+스킬은 작업 지침입니다. 특정 프로그램 설치, AI 모델 실행, 계정 연결 또는 자동화가 완료됐다는 뜻은 아닙니다. 외부 자료의 라이선스와 사용 권한을 확인하세요.
+
+Skills are instructions, not proof that software, AI models, accounts, or automation are installed or connected. Check licenses and permissions for third-party material.
